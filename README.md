@@ -140,17 +140,31 @@ Three distinct test scenarios are documented:
 
 The screenshots also include form submissions, AI qualification outputs, sent and received email evidence, workflow execution views, and CRM records.
 
-## Repository contents
+## Repository Contents
 
-- `docs/PROJECT-OVERVIEW.md` — business problem, objectives, use cases, and scope.
-- `docs/WORKFLOW-ARCHITECTURE.md` — node-by-node architecture and data flow.
-- `docs/AI-QUALIFICATION-LOGIC.md` — model output fields and observed examples.
-- `docs/EMAIL-AUTOMATION.md` — branch-specific communication and follow-up evidence.
-- `docs/CRM-DOCUMENTATION.md` — spreadsheet purpose and tracking fields.
-- `docs/TESTING-RESULTS.md` — Hot, Warm, and Cold test scenarios.
-- `docs/SETUP-GUIDE.md` — high-level implementation checklist.
-- `SECURITY.md` — safe publishing and credential handling.
-- `screenshots/` — evidence grouped by workflow, form, qualification, branch, email, and CRM.
+### Documentation
+
+- [Project Overview](docs/PROJECT-OVERVIEW.md)
+- [Workflow Architecture](docs/WORKFLOW-ARCHITECTURE.md)
+- [AI Qualification Logic](docs/AI-QUALIFICATION-LOGIC.md)
+- [Email Automation](docs/EMAIL-AUTOMATION.md)
+- [CRM Documentation](docs/CRM-DOCUMENTATION.md)
+- [Testing Results](docs/TESTING-RESULTS.md)
+- [Setup Guide](docs/SETUP-GUIDE.md)
+- [Security Policy](SECURITY.md)
+
+### Workflow Evidence
+
+All project screenshots are available in the [screenshots](screenshots/) folder.
+
+- AI Qualification screenshots
+- Cold Lead workflow screenshots
+- CRM screenshots
+- Email evidence screenshots
+- Form submission screenshots
+- Hot Lead workflow screenshots
+- Warm Lead workflow screenshots
+- Workflow architecture screenshots
 
 ## Technology stack
 
