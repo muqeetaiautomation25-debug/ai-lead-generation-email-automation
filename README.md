@@ -170,19 +170,7 @@ All 35 project screenshots are organized into the following categories:
 | [Cold Lead](screenshots/cold-lead/) | Cold lead routing and follow-up evidence. |
 | [Email Evidence](screenshots/email-evidence/) | Automated email communication evidence. |
 
-### Workflow Evidence
-
-All project screenshots are available in the [screenshots](screenshots/) folder.
-
-- AI Qualification screenshots
-- Cold Lead workflow screenshots
-- CRM screenshots
-- Email evidence screenshots
-- Form submission screenshots
-- Hot Lead workflow screenshots
-- Warm Lead workflow screenshots
-- Workflow architecture screenshots
-
+ 
 ## Technology stack
 
 - n8n — workflow automation and orchestration.
