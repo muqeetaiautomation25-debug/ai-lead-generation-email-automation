@@ -144,14 +144,31 @@ The screenshots also include form submissions, AI qualification outputs, sent an
 
 ### Documentation
 
-- [Project Overview](docs/PROJECT-OVERVIEW.md)
-- [Workflow Architecture](docs/WORKFLOW-ARCHITECTURE.md)
-- [AI Qualification Logic](docs/AI-QUALIFICATION-LOGIC.md)
-- [Email Automation](docs/EMAIL-AUTOMATION.md)
-- [CRM Documentation](docs/CRM-DOCUMENTATION.md)
-- [Testing Results](docs/TESTING-RESULTS.md)
-- [Setup Guide](docs/SETUP-GUIDE.md)
-- [Security Policy](SECURITY.md)
+| Document | Description |
+|---|---|
+| [Project Overview](docs/PROJECT-OVERVIEW.md) | Project purpose, business problem, solution, and key capabilities. |
+| [Workflow Architecture](docs/WORKFLOW-ARCHITECTURE.md) | Workflow structure, nodes, routing, and automation flow. |
+| [AI Qualification Logic](docs/AI-QUALIFICATION-LOGIC.md) | AI lead scoring, qualification fields, and Hot/Warm/Cold classification. |
+| [Email Automation](docs/EMAIL-AUTOMATION.md) | Automated email communication and follow-up process. |
+| [CRM Documentation](docs/CRM-DOCUMENTATION.md) | Google Sheets CRM structure and lead tracking fields. |
+| [Testing Results](docs/TESTING-RESULTS.md) | Test scenarios and observed Hot, Warm, and Cold lead results. |
+| [Setup Guide](docs/SETUP-GUIDE.md) | Project setup and configuration guidance. |
+| [Security Policy](SECURITY.md) | Security practices and sensitive information handling. |
+
+### Workflow Evidence
+
+All 35 project screenshots are organized into the following categories:
+
+| Evidence Category | Screenshots |
+|---|---|
+| [Workflow Architecture](screenshots/workflow/) | Overall n8n workflow structure and automation connections. |
+| [AI Qualification](screenshots/ai-qualification/) | AI qualification and structured output evidence. |
+| [Forms](screenshots/forms/) | Lead form and submission evidence. |
+| [CRM](screenshots/crm/) | Google Sheets CRM and lead records. |
+| [Hot Lead](screenshots/hot-lead/) | Hot lead routing and follow-up evidence. |
+| [Warm Lead](screenshots/warm-lead/) | Warm lead routing and follow-up evidence. |
+| [Cold Lead](screenshots/cold-lead/) | Cold lead routing and follow-up evidence. |
+| [Email Evidence](screenshots/email-evidence/) | Automated email communication evidence. |
 
 ### Workflow Evidence
 
